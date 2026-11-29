@@ -285,6 +285,7 @@ h1, h2, h3, h4, p { margin-top: 0; }
 .subproject-card a { display: inline-flex; align-items: center; gap: 6px; width: fit-content; margin-top: auto; padding-top: 5px; color: #1379d8; font-size: 14px; transition: color .2s ease; }
 .subproject-card a:hover, .subproject-card a:focus-visible { color: #075fae; text-decoration: underline; text-underline-offset: 3px; }
 .subproject-video video { object-fit: cover; }
+
 .see-more-wrap { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-top: 36px; }
 .button-light { border-color: #dce4e9; background: #fff; color: #263745; box-shadow: 0 6px 20px #1c2e3e0a; }
 .button-light:hover { transform: scale(1.02); border-color: #9cc9e8; box-shadow: 0 10px 28px #1c2e3e13; }
